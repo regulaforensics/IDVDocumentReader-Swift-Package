@@ -7,7 +7,7 @@ let binaryTargetName = "IDVDocumentReaderNightly"
 let package = Package(
     name: packageName,
     platforms: [
-        .iOS(.v15)
+        .iOS("16.0")
     ],
     products: [
         .library(
@@ -19,19 +19,19 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2158-nightly"
+            from: "4.0.2161-nightly"
         ),
         .package(
             name: "DocumentReader",
             url: "https://github.com/regulaforensics/DocumentReader-Swift-Package.git",
-            from: "9.11.7458-nightly"
+            from: "9.11.7476-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVDocumentReaderNightly/4.0.4276/IDVDocumentReaderNightly-4.0.4276.zip",
-            checksum: "8406ca08a49b72373f3a377457b1ae706d195559296f85d2039f0da58c392507"
+            url: "https://pods.regulaforensics.com/Nightly/IDVDocumentReaderNightly/4.0.4284/IDVDocumentReaderNightly-4.0.4284.zip",
+            checksum: "1ccbf602a386808eb156c5bd2dbe07d3b33f9cc88a58ca792a2e0879ca0cbd69"
         ),
         .target(
             name: "\(packageName)Common",
