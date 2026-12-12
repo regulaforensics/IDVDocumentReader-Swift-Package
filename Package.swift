@@ -2,7 +2,7 @@
 import PackageDescription
 
 let packageName = "IDVDocumentReader"
-let binaryTargetName = "IDVDocumentReaderStage"
+let binaryTargetName = "IDVDocumentReaderNightly"
 
 let package = Package(
     name: packageName,
@@ -19,19 +19,19 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2181-rc"
+            from: "4.0.2182-nightly"
         ),
         .package(
             name: "DocumentReader",
             url: "https://github.com/regulaforensics/DocumentReader-Swift-Package.git",
-            from: "9.11.7500-rc"
+            from: "9.12.7555-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Stage/IDVDocumentReaderStage/4.0.4343/IDVDocumentReaderStage-4.0.4343.zip",
-            checksum: "39f4f8689b74ce855366661e5c6f2f38a8cd6444f66f526ea4af29ccce25702a"
+            url: "https://pods.regulaforensics.com/Nightly/IDVDocumentReaderNightly/4.0.4344/IDVDocumentReaderNightly-4.0.4344.zip",
+            checksum: "9cdedae4965d9060cba3d30916b8da1617e37e5309e47b93c8f419accaaf97b5"
         ),
         .target(
             name: "\(packageName)Common",
