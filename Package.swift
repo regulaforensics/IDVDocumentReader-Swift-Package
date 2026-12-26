@@ -19,19 +19,19 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2227-nightly"
+            from: "4.0.2228-nightly"
         ),
         .package(
             name: "DocumentReader",
             url: "https://github.com/regulaforensics/DocumentReader-Swift-Package.git",
-            from: "9.13.7652-nightly"
+            from: "9.13.7655-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVDocumentReaderNightly/4.0.4438/IDVDocumentReaderNightly-4.0.4438.zip",
-            checksum: "4514339edca89572584c8b0c44042ed7b51ffcbdfe1f3f6396ed330324fbb42f"
+            url: "https://pods.regulaforensics.com/Nightly/IDVDocumentReaderNightly/4.0.4443/IDVDocumentReaderNightly-4.0.4443.zip",
+            checksum: "61cd278fdba36f12e6b0b76278b66f133445aeb79874b348419e847f960c40cf"
         ),
         .target(
             name: "\(packageName)Common",
